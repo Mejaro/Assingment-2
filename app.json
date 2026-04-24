@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "LUCT Reporting",
+    "slug": "luct-reporting-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#F3F7FA"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ls.luct.reportingapp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F3F7FA"
+      },
+      "package": "ls.luct.reportingapp"
+    },
+    "web": {},
+    "plugins": []
+  }
+}
