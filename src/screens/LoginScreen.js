@@ -319,7 +319,7 @@ export default function LoginScreen() {
                           label="Full Name"
                           value={rName}
                           onChangeText={setRName}
-                          placeholder="John Doe"
+                          placeholder="Bahlakoana Mejaro"
                           onFocus={() => setFocusedField('name')}
                           onBlur={() => setFocusedField(null)}
                           containerStyle={[
